@@ -1,0 +1,86 @@
+{
+  "complete": true,
+  "samples": 50000,
+  "threshold": 1.0,
+  "routed_images": 18074,
+  "narrow_only_top1": 73.49799871444702,
+  "wide_all_top1": 81.0920000076294,
+  "threshold_top1": 80.04,
+  "routed_narrow_top1": 43.941572308540344,
+  "routed_wide_top1": 62.039393186569214,
+  "full_path_matches_official": true,
+  "semantics": {
+    "freeze": "Unselected tokens keep their state from block k and stay as K/V (dense-mask oracle).",
+    "drop": "Unselected tokens are removed from the 6H sequence before block k.",
+    "mlp": "Attention on all tokens, MLP residual only on selected tokens (dense-mask oracle).",
+    "selection": "3H final-block CLS attention; lownorm ranks by negative 3H final-block token norm."
+  },
+  "results": [
+    {
+      "experiment": "freeze_drop",
+      "mode": "freeze",
+      "k": 0,
+      "ratio": 0.5,
+      "policy": "topk",
+      "name": "freeze_k0_topk_50",
+      "routed_images": 18074,
+      "routed_top1": 0.3983622883700343,
+      "overall_top1": 57.758
+    },
+    {
+      "experiment": "freeze_drop",
+      "mode": "drop",
+      "k": 0,
+      "ratio": 0.5,
+      "policy": "topk",
+      "name": "drop_k0_topk_50",
+      "routed_images": 18074,
+      "routed_top1": 61.02135664490428,
+      "overall_top1": 79.672
+    },
+    {
+      "experiment": "freeze_drop",
+      "mode": "drop",
+      "k": 0,
+      "ratio": 0.5,
+      "policy": "bottomk",
+      "name": "drop_k0_bottomk_50",
+      "routed_images": 18074,
+      "routed_top1": 34.165099037291135,
+      "overall_top1": 69.964
+    },
+    {
+      "experiment": "freeze_drop",
+      "mode": "drop",
+      "k": 0,
+      "ratio": 0.5,
+      "policy": "random",
+      "name": "drop_k0_random_50",
+      "routed_images": 18074,
+      "routed_top1": 56.81642137877614,
+      "overall_top1": 78.152
+    },
+    {
+      "experiment": "sink",
+      "mode": "mlp",
+      "k": 0,
+      "ratio": 0.5,
+      "policy": "topk",
+      "name": "mlp_k0_topk_50",
+      "routed_images": 18074,
+      "routed_top1": 17.566670355206373,
+      "overall_top1": 63.964
+    },
+    {
+      "experiment": "freeze_drop",
+      "mode": "drop",
+      "k": 0,
+      "ratio": 0.5,
+      "policy": "lownorm",
+      "name": "drop_k0_lownorm_50",
+      "routed_images": 18074,
+      "routed_top1": 48.041385415514,
+      "overall_top1": 74.98
+    }
+  ]
+}

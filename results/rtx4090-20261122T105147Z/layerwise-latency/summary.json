@@ -1,0 +1,173 @@
+{
+  "measurement": "Batch-1 full inference: 3H, attention capture for drop, entropy gate, optional 6H, sorting/gather; excludes loading, preprocessing and H2D",
+  "rows": [
+    {
+      "name": "full",
+      "samples": 1000,
+      "mean_ms": 6.023365047721503,
+      "p50_ms": 4.385071826012185,
+      "p95_ms": 9.977524941011023,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "uniform_25",
+      "samples": 1000,
+      "mean_ms": 5.9561787405206505,
+      "p50_ms": 4.33600100222975,
+      "p95_ms": 10.001718629306803,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "staged_25",
+      "samples": 1000,
+      "mean_ms": 5.930928746936843,
+      "p50_ms": 4.303046987236788,
+      "p95_ms": 10.051446928021807,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "linear_25",
+      "samples": 1000,
+      "mean_ms": 6.052927426295355,
+      "p50_ms": 4.265409156990548,
+      "p95_ms": 10.60588335385546,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "late_25",
+      "samples": 1000,
+      "mean_ms": 5.833984827777991,
+      "p50_ms": 4.165759154905876,
+      "p95_ms": 9.981850197073072,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "uniform_50",
+      "samples": 1000,
+      "mean_ms": 5.805201417805316,
+      "p50_ms": 4.133028715538481,
+      "p95_ms": 9.894215177822236,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "staged_50",
+      "samples": 1000,
+      "mean_ms": 5.837152162993638,
+      "p50_ms": 4.111843164234112,
+      "p95_ms": 10.040507939023275,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "linear_50",
+      "samples": 1000,
+      "mean_ms": 5.995435928848261,
+      "p50_ms": 4.093702513879785,
+      "p95_ms": 10.536068738050139,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "late_50",
+      "samples": 1000,
+      "mean_ms": 5.803079405721897,
+      "p50_ms": 4.085637842460224,
+      "p95_ms": 9.858777682529762,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "uniform_75",
+      "samples": 1000,
+      "mean_ms": 5.79191701929085,
+      "p50_ms": 4.086362683059027,
+      "p95_ms": 9.807206438078234,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "staged_75",
+      "samples": 1000,
+      "mean_ms": 5.828024578668797,
+      "p50_ms": 4.141062498092651,
+      "p95_ms": 9.958078927593306,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "linear_75",
+      "samples": 1000,
+      "mean_ms": 5.994732864938365,
+      "p50_ms": 4.152555833570659,
+      "p95_ms": 10.415144910803063,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "late_75",
+      "samples": 1000,
+      "mean_ms": 5.807537485806582,
+      "p50_ms": 4.122323337166259,
+      "p95_ms": 9.891080301410208,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "uniform_n124",
+      "samples": 1000,
+      "mean_ms": 5.799360155050332,
+      "p50_ms": 4.111266675560424,
+      "p95_ms": 9.92146432205724,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "uniform_n123",
+      "samples": 1000,
+      "mean_ms": 5.811430608349232,
+      "p50_ms": 4.099332494661212,
+      "p95_ms": 9.923310277129834,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "uniform_n149",
+      "samples": 1000,
+      "mean_ms": 5.801871130048919,
+      "p50_ms": 4.12133865756914,
+      "p95_ms": 9.796659258427098,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "uniform_n148",
+      "samples": 1000,
+      "mean_ms": 5.795147078538623,
+      "p50_ms": 4.106193800301601,
+      "p95_ms": 9.786846143348763,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "uniform_n147",
+      "samples": 1000,
+      "mean_ms": 5.7926418162727105,
+      "p50_ms": 4.119451701020202,
+      "p95_ms": 9.827470626138771,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "uniform_n164",
+      "samples": 1000,
+      "mean_ms": 5.782089866232127,
+      "p50_ms": 4.110952819852779,
+      "p95_ms": 9.793413731191928,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "uniform_n172",
+      "samples": 1000,
+      "mean_ms": 5.782263442175463,
+      "p50_ms": 4.127096326556057,
+      "p95_ms": 9.690858128791055,
+      "routed_fraction": 0.332
+    },
+    {
+      "name": "uniform_n180",
+      "samples": 1000,
+      "mean_ms": 5.781628358604697,
+      "p50_ms": 4.084768821485341,
+      "p95_ms": 9.78604863048531,
+      "routed_fraction": 0.332
+    }
+  ]
+}

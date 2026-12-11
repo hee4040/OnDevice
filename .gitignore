@@ -3,7 +3,20 @@
 data/
 checkpoints/
 third_party/
-results/
+/results/*
+
+# Share completed RTX 4090 benchmark JSON files.
+!/results/rtx4090-20261122T105147Z/
+!/results/rtx4090-3070-kd/
+/results/rtx4090-20261122T105147Z/**
+/results/rtx4090-3070-kd/**
+!/results/rtx4090-20261122T105147Z/**/
+!/results/rtx4090-3070-kd/**/
+!/results/rtx4090-20261122T105147Z/**/*.json
+!/results/rtx4090-3070-kd/**/*.json
+/results/**/environment.json
+/results/**/*.partial.json
+
 __pycache__/
 *.pyc
 

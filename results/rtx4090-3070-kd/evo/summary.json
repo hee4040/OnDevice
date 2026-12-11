@@ -1,0 +1,64 @@
+{
+  "samples": 50000,
+  "seed": 42,
+  "threshold": 1.0,
+  "methods": [
+    "last_cls",
+    "global_cls",
+    "evo_layer",
+    "evo_stage"
+  ],
+  "weights": "/shared_dir/OnDevice-rtx4090/checkpoints/kd_student.pth",
+  "weights_sha256": "37e9a36a3a33edc1baf7ef06c93ddb970cc3a4fafea92a413acc24eea2d628ae",
+  "checkpoint_sha256": "9ead984e9e39887eb037a42c189c58c0af14cd9c2771ad27b4b01876997242b5",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.5.1+cu124",
+  "precision": "FP32, TF32 allowed",
+  "cls_decay": 0.5,
+  "routed": 18074,
+  "elapsed_seconds": 65.90118718147278,
+  "finished": "2026-11-25T12:23:47.237502+00:00",
+  "top1": {
+    "narrow_correct": {
+      "all": 73.49799999999999,
+      "threshold_1": 73.49799999999999
+    },
+    "wide_correct": {
+      "all": 81.092,
+      "threshold_1": 80.04
+    },
+    "last_cls_50_correct": {
+      "all": 80.688,
+      "threshold_1": 79.672
+    },
+    "global_cls_50_correct": {
+      "all": 80.652,
+      "threshold_1": 79.642
+    },
+    "evo_layer_50_correct": {
+      "all": 79.242,
+      "threshold_1": 78.594
+    },
+    "evo_stage_50_correct": {
+      "all": 79.402,
+      "threshold_1": 78.682
+    }
+  },
+  "latency": {
+    "samples": 1000,
+    "warmup": 50,
+    "batch_size": 1,
+    "ratio": 0.5,
+    "threshold": 1,
+    "preprocessing_h2d_excluded": true,
+    "mean_ms": {
+      "full": 6.330840015783906,
+      "last_cls": 6.553808914031833,
+      "global_cls": 7.642604295280762,
+      "evo_layer": 9.19289085175842,
+      "evo_stage": 8.791511919582263
+    },
+    "other_gpu_processes_before": [],
+    "other_gpu_processes_after": []
+  }
+}
