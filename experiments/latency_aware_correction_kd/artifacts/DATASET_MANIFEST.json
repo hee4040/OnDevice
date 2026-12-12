@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "train": 1281167,
+    "validation": 50000,
+    "test": 100000
+  },
+  "groups": [
+    1150821,
+    63953,
+    66393,
+    50000,
+    100000
+  ],
+  "sha256": "081367e76680985514074fa7917abcb46bfa316dc3ac40c3763614e04e405373",
+  "source": "https://huggingface.co/datasets/ILSVRC/imagenet-1k@49e2ee26f3810fb5a7536bbf732a7b07389a47b5",
+  "duplicate_count": 8502,
+  "excluded_holdout": 8298,
+  "test_labels": null,
+  "manifest_seconds": 507.3732145859999
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "model": "baseline",
+    "policy": "economy",
+    "n": 50000,
+    "top1_pct": 78.408,
+    "top5_pct": 94.308,
+    "gmac": 1.6800072733900802
+  },
+  {
+    "model": "baseline",
+    "policy": "balanced",
+    "n": 50000,
+    "top1_pct": 80.002,
+    "top5_pct": 94.972,
+    "gmac": 2.07128937320448
+  },
+  {
+    "model": "baseline",
+    "policy": "accuracy",
+    "n": 50000,
+    "top1_pct": 80.418,
+    "top5_pct": 95.106,
+    "gmac": 2.26511855265792
+  },
+  {
+    "model": "meeting_standard",
+    "policy": "economy",
+    "n": 50000,
+    "top1_pct": 78.098,
+    "top5_pct": 94.094,
+    "gmac": 1.64818393442304
+  },
+  {
+    "model": "meeting_standard",
+    "policy": "balanced",
+    "n": 50000,
+    "top1_pct": 79.496,
+    "top5_pct": 94.806,
+    "gmac": 2.009706522624
+  },
+  {
+    "model": "meeting_standard",
+    "policy": "accuracy",
+    "n": 50000,
+    "top1_pct": 79.752,
+    "top5_pct": 94.932,
+    "gmac": 2.18776306771968
+  },
+  {
+    "model": "meeting_correction",
+    "policy": "economy",
+    "n": 50000,
+    "top1_pct": 78.058,
+    "top5_pct": 94.086,
+    "gmac": 1.6486677723340801
+  },
+  {
+    "model": "meeting_correction",
+    "policy": "balanced",
+    "n": 50000,
+    "top1_pct": 79.52799999999999,
+    "top5_pct": 94.854,
+    "gmac": 2.01180295415808
+  },
+  {
+    "model": "meeting_correction",
+    "policy": "accuracy",
+    "n": 50000,
+    "top1_pct": 79.84,
+    "top5_pct": 94.966,
+    "gmac": 2.1893516363980803
+  }
+]

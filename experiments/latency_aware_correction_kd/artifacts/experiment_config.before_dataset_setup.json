@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "batch": 32,
+  "train_batch": 16,
+  "epochs": 1,
+  "lr": 1e-05,
+  "alpha": 1.0,
+  "temp": 1.0,
+  "kd_weight": 0.5,
+  "ni_margin_pp": 0.1,
+  "source": "",
+  "train": "/content/imagenet/train",
+  "val": "/content/imagenet/validation",
+  "test": "/content/imagenet/test",
+  "numeric_mapping": false,
+  "lat_n": 1000,
+  "lat_blocks": 10,
+  "old_blocks": 20,
+  "shard": 2048
+}

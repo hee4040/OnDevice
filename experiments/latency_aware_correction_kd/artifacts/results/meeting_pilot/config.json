@@ -1,0 +1,16 @@
+{
+  "manifest": "081367e76680985514074fa7917abcb46bfa316dc3ac40c3763614e04e405373",
+  "initial": "37e9a36a3a33edc1baf7ef06c93ddb970cc3a4fafea92a413acc24eea2d628ae",
+  "teacher": "aad11a6baff47f5da5459fec7ed960794350cafd56cc8de7cc156d222c400cfd",
+  "seed": 42,
+  "train_batch": 16,
+  "lr": 1e-05,
+  "alpha": 1.0,
+  "temp": 1.0,
+  "kd_weight": 0.5,
+  "images": 16000,
+  "ids_sha": "13788d325d57fc032a0a920bda004fca9941437bb1871abfbd2436703eebec92",
+  "validation_images": 50000,
+  "classes": 1000,
+  "correction_examples": 1871
+}

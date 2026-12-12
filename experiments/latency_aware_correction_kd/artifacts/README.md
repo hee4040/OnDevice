@@ -1,0 +1,1 @@
+Run the supplied notebook in order with identical RUN_ID and configuration. Authenticate to authorized HF dataset; bounded parquet reader downloads shards on demand. Do not push data or weights. RTX requires a fresh run and GPU-specific profiling.

@@ -1,0 +1,354 @@
+[
+  {
+    "preset": "economy",
+    "metric": "gmac",
+    "objective": "A",
+    "policy": {
+      "gate": 1.0,
+      "boundaries": [
+        2.3,
+        2.35
+      ],
+      "ratios": [
+        0.25,
+        0.5,
+        0.75
+      ]
+    },
+    "tuning_accuracy": 0.8651040607946461,
+    "tuning_cost": 1.632631018443169,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "economy",
+    "metric": "gmac",
+    "objective": "B",
+    "policy": {
+      "gate": 1.0,
+      "boundaries": [
+        2.3,
+        2.35
+      ],
+      "ratios": [
+        0.25,
+        0.5,
+        0.75
+      ]
+    },
+    "tuning_accuracy": 0.8651040607946461,
+    "tuning_cost": 1.632631018443169,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "economy",
+    "metric": "eager",
+    "objective": "A",
+    "policy": {
+      "gate": 1.25,
+      "boundaries": [],
+      "ratios": [
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.8680124466405016,
+    "tuning_cost": 7.415981036763861,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "economy",
+    "metric": "eager",
+    "objective": "B",
+    "policy": {
+      "gate": 1.0,
+      "boundaries": [
+        1.25
+      ],
+      "ratios": [
+        0.75,
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.8837427485809891,
+    "tuning_cost": 7.957445011276009,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "economy",
+    "metric": "graph",
+    "objective": "A",
+    "policy": {
+      "gate": 1.1,
+      "boundaries": [
+        1.85
+      ],
+      "ratios": [
+        0.25,
+        0.5
+      ]
+    },
+    "tuning_accuracy": 0.8653386080402796,
+    "tuning_cost": 3.2099924701142024,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "economy",
+    "metric": "graph",
+    "objective": "B",
+    "policy": {
+      "gate": 1.05,
+      "boundaries": [
+        2.0,
+        2.2
+      ],
+      "ratios": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.8660891592263068,
+    "tuning_cost": 3.225419689340711,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "balanced",
+    "metric": "gmac",
+    "objective": "A",
+    "policy": {
+      "gate": 0.75,
+      "boundaries": [
+        1.4,
+        2.25
+      ],
+      "ratios": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.883602020233609,
+    "tuning_cost": 1.9597131790688789,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "balanced",
+    "metric": "gmac",
+    "objective": "B",
+    "policy": {
+      "gate": 0.75,
+      "boundaries": [
+        1.35,
+        2.25
+      ],
+      "ratios": [
+        0.25,
+        0.5,
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.8841805701061717,
+    "tuning_cost": 1.9767398087440464,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "balanced",
+    "metric": "eager",
+    "objective": "A",
+    "policy": {
+      "gate": 1.0,
+      "boundaries": [
+        1.15
+      ],
+      "ratios": [
+        0.75,
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.8836332931996935,
+    "tuning_cost": 7.945308409357994,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "balanced",
+    "metric": "eager",
+    "objective": "B",
+    "policy": {
+      "gate": 0.8,
+      "boundaries": [
+        1.25
+      ],
+      "ratios": [
+        0.75,
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.8923740872203024,
+    "tuning_cost": 8.482784609343677,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "balanced",
+    "metric": "graph",
+    "objective": "A",
+    "policy": {
+      "gate": 0.85,
+      "boundaries": [
+        1.15,
+        2.15,
+        2.2
+      ],
+      "ratios": [
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.8836332931996935,
+    "tuning_cost": 3.6420395937260404,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "balanced",
+    "metric": "graph",
+    "objective": "B",
+    "policy": {
+      "gate": 0.85,
+      "boundaries": [
+        1.15,
+        2.1,
+        2.25
+      ],
+      "ratios": [
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.8838365674792426,
+    "tuning_cost": 3.644627926340274,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "accuracy",
+    "metric": "gmac",
+    "objective": "A",
+    "policy": {
+      "gate": 0.7,
+      "boundaries": [
+        1.15,
+        2.1
+      ],
+      "ratios": [
+        0.25,
+        0.5,
+        0.75
+      ]
+    },
+    "tuning_accuracy": 0.8876205963754632,
+    "tuning_cost": 2.0944492985145966,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "accuracy",
+    "metric": "gmac",
+    "objective": "B",
+    "policy": {
+      "gate": 0.6,
+      "boundaries": [
+        1.15,
+        2.1,
+        2.25
+      ],
+      "ratios": [
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.8889027879849264,
+    "tuning_cost": 2.147428892491924,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "accuracy",
+    "metric": "eager",
+    "objective": "A",
+    "policy": {
+      "gate": 0.9,
+      "boundaries": [],
+      "ratios": [
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.888136600315857,
+    "tuning_cost": 8.164112086972844,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "accuracy",
+    "metric": "eager",
+    "objective": "B",
+    "policy": {
+      "gate": 0.75,
+      "boundaries": [
+        0.8,
+        1.25
+      ],
+      "ratios": [
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.8942504651853705,
+    "tuning_cost": 8.631239365162244,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "accuracy",
+    "metric": "graph",
+    "objective": "A",
+    "policy": {
+      "gate": 0.75,
+      "boundaries": [
+        1.05,
+        2.1,
+        2.15
+      ],
+      "ratios": [
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.8875736869263365,
+    "tuning_cost": 3.7960909191061685,
+    "status": "CANDIDATE_FOUND"
+  },
+  {
+    "preset": "accuracy",
+    "metric": "graph",
+    "objective": "B",
+    "policy": {
+      "gate": 0.75,
+      "boundaries": [
+        1.05,
+        2.0,
+        2.2
+      ],
+      "ratios": [
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    "tuning_accuracy": 0.8876831423076321,
+    "tuning_cost": 3.803792414688484,
+    "status": "CANDIDATE_FOUND"
+  }
+]
