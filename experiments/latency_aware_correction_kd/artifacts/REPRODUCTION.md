@@ -1,1 +1,0 @@
-Use the notebook with the pinned repositories, authorized data, and original weights. For RTX use a new RUN_ID; reprofile on that GPU. Frozen T4 transfer evaluation is not automated in this version.

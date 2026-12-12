@@ -351,12 +351,12 @@ cd OnDevice
 | reports/MEETING_REPORT.md | KD 파일럿 비교 결과 |
 | reports/REPRODUCTION.md | 재현 방법 |
 | artifacts/ | 실험 설정 및 결과 자료 |
-| artifacts/results/meeting_pilot/ | KD 파일럿 결과 |
-| artifacts/results/meeting_pilot/validation_12a/ | 실측 Latency 및 통계 분석 |
+| results/meeting_pilot/ | KD 파일럿 결과 |
+| results/meeting_pilot/validation_12a/ | 실측 Latency 및 통계 분석 |
 
 기존 통합 모델의 구현은 저장소 루트의 `efficient_vit/`에 유지한다.
 
-실험 결과 파일은 기존 디렉터리 구조를 보존하여 `artifacts/`에 정리한다.
+실험 결과 파일은 `results/`에, 실험 환경 및 재현 자료는 `artifacts/`에 정리한다.
 
 ## 10. 실험 한계 및 후속 연구
 
